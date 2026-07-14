@@ -1,0 +1,150 @@
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('../fonts/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-image: url('../images/background.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: center; // логотип по центру по горизонтали
+  align-items: center;     // по вертикали
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border-bottom: 2px solid rgba(255, 255, 255, 1);
+  border-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 1) 50%,
+    transparent 100%
+  );
+  border-image-slice: 1;
+}
+
+main {
+text-align: center;
+  padding: 50px;
+}
+
+.quote {
+  font-family: 'Bebas Neue', sans-serif;
+  display:inline-block;
+  width: fit-content;
+  max-width: 600px;
+  padding: 12px 24px;
+  font-size: 24px;
+  color: white;
+  text-align: center;
+   background: rgba(0, 0, 0, 0.3);
+   border-top: 2px solid rgba(255, 255, 255, 1);
+   border-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 1) 50%,
+    transparent 100%
+  );
+  border-image-slice: 1;
+  border-bottom: 2px solid rgba(255, 255, 255, 1);
+   max-height: 70vh;
+    overflow-y: auto;
+    padding: 12px 24px;
+     &::-webkit-scrollbar {
+        width: 3px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+         background: linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(255, 255, 255, 0.8) 50%,
+            transparent 100%
+        );
+        border-radius: 3px;
+    }
+    &::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(255, 255, 255, 1) 50%,
+            transparent 100%
+        );
+    }
+
+}
+
+.footer {
+  font-size: 14px;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 50px;
+  background: rgba(0, 0, 0, 0.5);
+   position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin-bottom: 0;
+    border-top: 2px solid rgba(255, 255, 255, 1);
+    border-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 1) 50%,
+    transparent 100%
+  );
+  border-image-slice: 1;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.header__logo {
+  height: 60px;
+  width: auto;
+  transition: filter 0.3s ease;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+  50% {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.8));
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+}
+
+.header__logo-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.header__logo-button:hover .header__logo {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+}
+
+.header__logo-button.playing .header__logo {
+  animation: none;
+  filter: drop-shadow(0 0 10px rgba(0, 255, 0, 0.9));
+}
