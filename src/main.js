@@ -18,3 +18,9 @@ logoButton.addEventListener('click', () => {
 
 import logo from './images/logo.png';
 document.querySelector('.header__logo').src = logo;
+
+
+new HtmlWebpackPlugin({
+    template: './index.html',
+    favicon: './src/images/logo.png'
+});

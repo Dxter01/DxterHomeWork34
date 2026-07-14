@@ -11,9 +11,11 @@ module.exports = {
     },
     plugins: [
         new HtmlWebpackPlugin({
-            template: './index.html'
+            template: './index.html',
+            favicon: './src/images/logo.png'
         })
     ],
+
     module: {
         rules: [
             {
