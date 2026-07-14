@@ -4,7 +4,7 @@ An atmospheric single-page site themed around the Fireflies faction (The Last of
 
 ## About
 
-A faction manifesto page featuring a themed background image, a logo, manifesto text, and background music that toggles on/off with a click on the logo.
+A promotional page for joining the TLOU fraction, featuring a themed background image, a logo, text, and background music that can be turned on or off by clicking the logo.
 
 ## Tech Stack
 
